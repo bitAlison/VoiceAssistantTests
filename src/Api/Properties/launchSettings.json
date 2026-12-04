@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "Api": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "Pedidos__LimitePorPagina": "50",
+        "Pedidos__ModoLegado": "true",
+        "Banco__Servidor": "sql-sintetico-01"
+      }
+    }
+  }
+}
